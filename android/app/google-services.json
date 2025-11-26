@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62881765452",
+    "project_id": "sehati-62bc0",
+    "storage_bucket": "sehati-62bc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62881765452:android:bfe751ae373d443485fce9",
+        "android_client_info": {
+          "package_name": "com.example.sehati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvY2kCNYNqfAPqCHP-YzU45EQs6dOmf8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
